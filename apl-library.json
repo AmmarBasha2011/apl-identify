@@ -1,0 +1,20 @@
+{
+  "name": "identify",
+  "package": "identify",
+  "version": "1.0.0",
+  "title": "مكتبة identify للغة APL",
+  "description": "مكتبة identify للغة APL. كلمات عربية للغة APL تلف حزمة identify.",
+  "entry": "identify_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "identify"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "identify"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-identify"
+}
