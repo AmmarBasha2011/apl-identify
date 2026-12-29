@@ -1,3 +1,5 @@
+Last updated: 2026-12-10
+
 # مكتبة identify للغة APL
 
 مكتبة identify للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `identify`.
